@@ -47,15 +47,6 @@
 
 ---
 
-### 🚀 Featured Systems & Projects
-
-- **[Data Ingestion Tool](https://github.com/pranay-code24/Data-Ingestion-Tool)** *(FastAPI, ClickHouse, Docker, React.js)*  
-  Dockerized Python stream-processing engine capable of ingesting **50,000+ rows/minute** into ClickHouse with fault-tolerant schema handling and real-time JWT-secured telemetry.
-- **[Career Mania — Scalable Job Portal](https://github.com/pranay-code24/Career-Mania)** *(MERN Stack, Redis, Cloudinary, JWT)*  
-  Automated resume parsing platform improving match relevance by **35%**, with optimized MongoDB aggregation pipelines cutting query latency by **40%** and **99.9% upload availability**.
-
----
-
 ### 🏆 Honors & Competitive Programming
 
 - **2x Smart India Hackathon Grand Finalist & Team Lead (2025 & 2024):** Selected in the **Top 1%** of teams nationwide by the Ministry of Education.
