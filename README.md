@@ -11,7 +11,6 @@
     &nbsp;
     <img src="https://img.shields.io/badge/Former_SWE_Intern-Agoda-EC4899?style=for-the-badge&labelColor=0F172A" alt="Agoda" />
     &nbsp;
-    <img src="https://img.shields.io/badge/Backend_%26_Distributed_Systems-0EA5E9?style=for-the-badge&labelColor=0F172A" alt="Backend & Distributed Systems" />
   </p>
 
   <!-- SOCIAL & CP LINKS -->
