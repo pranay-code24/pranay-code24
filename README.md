@@ -1,21 +1,18 @@
 <div align="center">
 
-  <!-- CLEAN & ATTRACTIVE NAME HEADER -->
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=800&size=38&duration=1&pause=100000&color=FFFFFF&center=true&vCenter=true&repeat=false&width=600&height=55&lines=Pranay+Gumashta" alt="Pranay Gumashta" />
+  <!-- BANNER HEADER -->
+  <img src="./a.png" alt="Pranay Gumashta — Software Engineer | Backend & Distributed Systems" width="100%" />
 
+  <br/><br/>
+
+  <!-- ROLE & IDENTITY BADGES -->
   <p align="center">
-    <img src="https://img.shields.io/badge/SWE-Mercor-6366F1?style=for-the-badge&labelColor=1E1B4B" alt="Mercor" />
+    <img src="https://img.shields.io/badge/SWE-Mercor-6366F1?style=for-the-badge&labelColor=0F172A" alt="Mercor" />
     &nbsp;
-    <img src="https://img.shields.io/badge/Former_SWE_Intern-Agoda-EC4899?style=for-the-badge&labelColor=1E1B4B" alt="Agoda" />
+    <img src="https://img.shields.io/badge/Former_SWE_Intern-Agoda-EC4899?style=for-the-badge&labelColor=0F172A" alt="Agoda" />
     &nbsp;
-    <img src="https://img.shields.io/badge/Backend_%26_Distributed_Systems-0EA5E9?style=for-the-badge&labelColor=0F172A" alt="Backend" />
+    <img src="https://img.shields.io/badge/Backend_%26_Distributed_Systems-0EA5E9?style=for-the-badge&labelColor=0F172A" alt="Backend & Distributed Systems" />
   </p>
-
-  <p align="center">
-    <sub><b><h4> Building High-Throughput Systems & Scalable Architectures</h4></b></sub>
-  </p>
-
-  <br/>
 
   <!-- SOCIAL & CP LINKS -->
   <p align="center">
@@ -44,11 +41,7 @@
 
 <br/>
 
----
-
 ## ⚡ Engineering Experience & Impact
-
-<br/>
 
 ### 🟣 **Mercor** — *Contract Software Engineer*
 ![](https://img.shields.io/badge/Role-AI_%26_Backend_Engineering-6366F1?style=flat-square) ![](https://img.shields.io/badge/Location-Remote-334155?style=flat-square)
@@ -59,7 +52,7 @@
 <br/>
 
 ### 🔴 **Agoda** — *Software Engineer Intern*
-![](https://img.shields.io/badge/Timeline-Jun_2026_–_Sep_2026-E11D48?style=flat-square) ![](https://img.shields.io/badge/Location-Gurugram,_India-334155?style=flat-square) ![](https://img.shields.io/badge/Stack-Scala_%7C_Kafka_%7C_Kibana-0F172A?style=flat-square)
+![](https://img.shields.io/badge/Timeline-Jun_2026_%E2%80%93_Sep_2026-E11D48?style=flat-square) ![](https://img.shields.io/badge/Location-Gurugram,_India-334155?style=flat-square) ![](https://img.shields.io/badge/Stack-Scala_%7C_Kafka_%7C_Kibana-0F172A?style=flat-square)
 
 - Engineered log-analysis workflows for the Scala-based `search-api` handling **2M+ daily events**, validating display and booking metrics to reduce tracking discrepancies by **12%**.
 - Resolved internal routing and telemetry bottlenecks across Agile sprints, optimizing JSON serialization to cut log payload overhead by **15%**.
@@ -68,18 +61,14 @@
 <br/>
 
 ### 🔵 **TechNirmaan** — *Data Structures & Algorithms Mentor Intern*
-![](https://img.shields.io/badge/Timeline-Dec_2025_–_Jan_2026-0284C7?style=flat-square) ![](https://img.shields.io/badge/Location-Hyderabad,_India-334155?style=flat-square)
+![](https://img.shields.io/badge/Timeline-Dec_2025_%E2%80%93_Jan_2026-0284C7?style=flat-square) ![](https://img.shields.io/badge/Location-Hyderabad,_India-334155?style=flat-square)
 
 - Mentored **400+ students** in advanced Data Structures & Algorithms by designing custom problem sets around reusable patterns (**Sliding Window, BFS, Dynamic Programming, Graphs**).
 - Conducted daily code reviews and live debugging sessions, helping students optimize solutions from `O(N²)` to `O(N log N)`.
 
 <br/>
 
----
-
 ## 🛠️ Technical Arsenal
-
-<br/>
 
 | Category | Technologies & Tools |
 | :--- | :--- |
@@ -90,46 +79,42 @@
 
 <br/>
 
----
-
 ## 🏆 Honors & Competitive Programming
 
-<br/>
-
-<table>
+<table width="100%">
   <tr>
     <td width="50%" valign="top">
       <h3>🏆 2x Smart India Hackathon Finalist</h3>
       <p>
-        <img src="https://img.shields.io/badge/2024_%26_2025-Grand_Finalist_%26_Team_Lead-F59E0B?style=flat-square" />
-        <img src="https://img.shields.io/badge/Rank-Top_1%25_Nationwide-10B981?style=flat-square" />
+        <img src="https://img.shields.io/badge/2024_%26_2025-Grand_Finalist_%26_Team_Lead-F59E0B?style=flat-square" alt="SIH Finalist" />
+        <img src="https://img.shields.io/badge/Rank-Top_1%25_Nationwide-10B981?style=flat-square" alt="Top 1% Nationwide" />
       </p>
       <p>Selected in the <b>Top 1% of teams nationwide</b> by the Ministry of Education for architecting scalable full-stack e-governance solutions.</p>
     </td>
     <td width="50%" valign="top">
       <h3>🥈 National Hackathon Podiums</h3>
       <p>
-        <img src="https://img.shields.io/badge/Hacksagon_2026-National_Runner--Up-EC4899?style=flat-square" />
-        <img src="https://img.shields.io/badge/Finalist-6x_National_Hackathons-6366F1?style=flat-square" />
+        <img src="https://img.shields.io/badge/Hacksagon_2026-National_Runner--Up-EC4899?style=flat-square" alt="Hacksagon Runner-Up" />
+        <img src="https://img.shields.io/badge/Finalist-6x_National_Hackathons-6366F1?style=flat-square" alt="6x National Finalist" />
       </p>
-      <p><b>National Runner-Up at Hacksagon 2026</b> (IIIT Gwalior) among <b>4,000+ teams</b> & Grand Finalist at <b>CODESRIJAN</b> (72-hour solo architecture build).</p>
+      <p><b>National Runner-Up at Hacksagon 2026</b> (IIIT Gwalior) among <b>4,000+ teams</b> &amp; Grand Finalist at <b>CODESRIJAN</b> (72-hour solo architecture build).</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🔥 ICPC & Competitive Programming</h3>
+      <h3>🔥 ICPC &amp; Competitive Programming</h3>
       <p>
-        <img src="https://img.shields.io/badge/ICPC_2024-AIR_1101-3B82F6?style=flat-square" />
-        <img src="https://img.shields.io/badge/ICPC_2025-AIR_1177-3B82F6?style=flat-square" />
-        <img src="https://img.shields.io/badge/DSA-1000%2B_Solved-F97316?style=flat-square" />
+        <img src="https://img.shields.io/badge/ICPC_2024-AIR_1101-3B82F6?style=flat-square" alt="ICPC 2024" />
+        <img src="https://img.shields.io/badge/ICPC_2025-AIR_1177-3B82F6?style=flat-square" alt="ICPC 2025" />
+        <img src="https://img.shields.io/badge/DSA-1000%2B_Solved-F97316?style=flat-square" alt="1000+ DSA Solved" />
       </p>
       <p>Secured <b>AIR 1101 (2024)</b> and <b>AIR 1177 (2025)</b> in ICPC Prelims against 5,000+ teams; solved <b>1,000+ problems</b> across Codeforces, LeetCode, and CodeChef.</p>
     </td>
     <td width="50%" valign="top">
       <h3>⚡ Hack This Fall 2025 — Microsoft</h3>
       <p>
-        <img src="https://img.shields.io/badge/Venue-Microsoft_Hyderabad-00A4EF?style=flat-square" />
-        <img src="https://img.shields.io/badge/Selection-Top_5%25_Coders_in_India-10B981?style=flat-square" />
+        <img src="https://img.shields.io/badge/Venue-Microsoft_Hyderabad-00A4EF?style=flat-square" alt="Microsoft Hyderabad" />
+        <img src="https://img.shields.io/badge/Selection-Top_5%25_Coders_in_India-10B981?style=flat-square" alt="Top 5% Coders" />
       </p>
       <p>Shortlisted among the <b>Top 5% of coders in India</b> for the exclusive 8-hour in-person buildathon hosted at the Microsoft Hyderabad campus.</p>
     </td>
