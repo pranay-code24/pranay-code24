@@ -1,0 +1,16 @@
+<svg fill="none" viewBox="0 0 900 410" width="900" height="410" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg-skills" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D4ECF8" />
+      <stop offset="40%" stop-color="#DFD3F2" />
+      <stop offset="75%" stop-color="#F9D5C4" />
+      <stop offset="100%" stop-color="#FAF8FA" />
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="410" rx="20" fill="url(#bg-skills)" />
+  <circle cx="80" cy="70" r="160" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1.5" />
+  <circle cx="820" cy="360" r="180" stroke="#FFFFFF" stroke-opacity="0.4" stroke-width="1.5" />
+
+  
+    
