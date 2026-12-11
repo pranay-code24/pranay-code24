@@ -74,7 +74,6 @@
         &nbsp;
         <img src="https://img.shields.io/badge/Location-Gurugram,_India-334155?style=for-the-badge&labelColor=0F172A" height="25" alt="Location" />
         &nbsp;
-        <img src="https://img.shields.io/badge/Stack-Scala_%7C_Kafka_%7C_Kibana-0EA5E9?style=for-the-badge&labelColor=0F172A" height="25" alt="Stack" />
       </p>
       <ul>
         <li>Engineered log-analysis workflows for the Scala-based <code>search-api</code> handling <b>2M+ daily events</b>, validating display and booking metrics to reduce tracking discrepancies by <b>12%</b>.</li>
